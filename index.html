@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Bisma ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         BIRTHDAY PAGE
+    ========================== -->
+    <section id="birthdayPage" class="page active">
+
+        <div class="card">
+
+            <div class="confetti">🎉 🎈 ✨ 💖 🎂 ✨ 🎈 🎉</div>
+
+            <h1>Happy Birthday, Bisma! 🎂❤️</h1>
+
+            <img
+                src="assets/girl.jpeg"
+                alt="Bisma"
+                class="bisma-photo"
+            >
+
+            <h2>Today is all about you! 🥳</h2>
+
+            <p class="birthday-message">
+                Happy Birthday to the most special person! ❤️
+
+                <br><br>
+
+                I hope your day is filled with happiness,
+                laughter, beautiful memories and lots of cake. 🎂
+
+                <br><br>
+
+                But wait...
+
+                <br>
+
+                I have prepared something for you. 👀
+            </p>
+
+            <button onclick="startQuiz()">
+                There's a Surprise for You 👀
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         QUESTION PAGE
+    ========================== -->
+    <section id="quizPage" class="page">
+
+        <div class="quiz-card">
+
+            <div class="progress">
+                Question <span id="questionNumber">1</span> / 3
+            </div>
+
+            <h1 id="question"></h1>
+
+            <div id="options"></div>
+
+            <p id="wrongMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL VIDEO PAGE
+    ========================== -->
+    <section id="finalPage" class="page">
+
+        <div class="final-card">
+
+            <h1>Okay... You Passed! 🎉❤️</h1>
+
+            <p>
+                Now it's time for the actual surprise...
+            </p>
+
+            <video
+                id="myVideo"
+                controls
+                playsinline
+                class="final-video"
+            >
+                <source src="assets/my video.mp4" type="video/mp4">
+                Your browser does not support the video.
+            </video>
+
+            <h2>Happy Birthday, Bisma! ❤️🎂</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- Her "Nai!" voice -->
+    <audio id="naiSound">
+        <source src="assets/naiSound.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

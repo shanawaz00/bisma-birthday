@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    min-height: 100vh;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Pages */
+
+.page {
+    display: none;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.page.active {
+    display: flex;
+}
+
+
+/* Birthday Card */
+
+.card,
+.quiz-card,
+.final-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    width: 100%;
+    max-width: 600px;
+
+    padding: 35px;
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Heading */
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+
+/* Photo */
+
+.bisma-photo {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    margin: 15px;
+}
+
+
+/* Message */
+
+.birthday-message {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+
+/* Button */
+
+button {
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 30px;
+
+    background: white;
+    color: #ff4f81;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+
+/* Confetti */
+
+.confetti {
+    font-size: 25px;
+    margin-bottom: 10px;
+
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* Quiz */
+
+.progress {
+    font-size: 16px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+#question {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+
+/* Options */
+
+#options {
+    display: grid;
+    gap: 15px;
+}
+
+.option-button {
+    width: 100%;
+
+    background: white;
+    color: #ff4f81;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    font-size: 17px;
+
+    transition: 0.2s;
+}
+
+.option-button:hover {
+    transform: scale(1.03);
+}
+
+
+/* Wrong answer */
+
+#wrongMessage {
+    min-height: 40px;
+
+    margin-top: 20px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+
+/* Final */
+
+.final-card p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.final-video {
+    width: 100%;
+    max-height: 500px;
+
+    border-radius: 15px;
+
+    margin: 15px 0;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .card,
+    .quiz-card,
+    .final-card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    #question {
+        font-size: 23px;
+    }
+
+    .bisma-photo {
+        width: 180px;
+        height: 180px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.shake {
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-8px);
+    }
+
+    50% {
+        transform: translateX(8px);
+    }
+
+    75% {
+        transform: translateX(-8px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
